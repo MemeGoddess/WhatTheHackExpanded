@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>What the Hack?! (Continued)</li>			
+		</mods>
+		<match Class="PatchOperationSequence">
+			<success>Always</success>
+			<operations>
+				<li Class="PatchOperationFindMod">
+					<mods>
+						<li>Vanilla Furniture Expanded - Production</li>
+					</mods>
+					<match Class="PatchOperationSequence">
+						<success>Always</success>
+						<operations>
+							<li Class="PatchOperationAdd">
+								<xpath>/Defs/WorkGiverDef[defName="Gastro_DoBillsCook"]/fixedBillGiverDefs</xpath>
+								<value>
+									<li>VFE_TableStoveLarge</li>
+								</value>
+							</li>
+						</operations>						
+					</match>
+				</li> 
+			</operations>
+		</match>
+	</Operation>		
+</Patch>

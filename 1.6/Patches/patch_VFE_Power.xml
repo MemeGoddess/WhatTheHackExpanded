@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>What the Hack?! (Continued)</li>			
+		</mods>
+		<match Class="PatchOperationSequence">
+			<success>Always</success>
+			<operations>
+				<li Class="PatchOperationFindMod">
+					<mods>
+						<li>Vanilla Furniture Expanded - Power</li>
+					</mods>
+					<match Class="PatchOperationSequence">
+						<success>Always</success>
+						<operations>
+							<li Class="PatchOperationAdd">
+								<xpath>/Defs/ThingDef[defName="WTH_TableMechanoidWorkshop"]/recipes</xpath>
+								<value>
+									<li>WTHExCore_Craft_VanometricModule_VFE_SV</li>
+									<li>WTHExCore_Craft_VanometricModule_VFE_LV</li>
+								</value>
+							</li>
+
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/RecipeDef[defName="WTHExCore_Craft_VanometricModule_VFE_SV"]/ingredients</xpath>
+								<value>
+									<ingredients>
+										<li>
+											<filter>
+											  <thingDefs>
+												<li>WTH_MechanoidChip</li>
+											  </thingDefs>
+											</filter>
+											<count>5</count>
+										</li>
+										<li>
+											<filter>
+												<thingDefs>
+													<li>WTH_MechanoidParts</li>
+												</thingDefs>
+											</filter>
+											<count>5</count>
+										</li>
+										<li>
+											<filter>
+												<thingDefs>
+													<li>ComponentSpacer</li>
+												</thingDefs>
+											</filter>
+											<count>1</count>
+										</li>
+										<li>
+											<filter>
+											  <thingDefs>
+												<li>VFE_SmallVanometricPowerCell</li>
+											  </thingDefs>
+											</filter>
+											<count>1</count>
+										</li>
+									</ingredients>
+								</value>
+							</li> 
+							
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/RecipeDef[defName="WTHExCore_Craft_VanometricModule_VFE_SV"]/fixedIngredientFilter</xpath>
+								<value>
+									<fixedIngredientFilter>
+										<thingDefs>
+											<li>VFE_SmallVanometricPowerCell</li>
+											<li>ComponentSpacer</li>
+											<li>WTH_MechanoidParts</li>
+											<li>WTH_MechanoidChip</li>
+										</thingDefs>
+									</fixedIngredientFilter>
+								</value>
+							</li> 
+							
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/RecipeDef[defName="WTHExCore_Craft_VanometricModule_VFE_LV"]/ingredients</xpath>
+								<value>
+									<ingredients>
+										<li>
+											<filter>
+											  <thingDefs>
+												<li>WTH_MechanoidChip</li>
+											  </thingDefs>
+											</filter>
+											<count>10</count>
+										</li>
+										<li>
+											<filter>
+												<thingDefs>
+													<li>WTH_MechanoidParts</li>
+												</thingDefs>
+											</filter>
+											<count>10</count>
+										</li>
+										<li>
+											<filter>
+												<thingDefs>
+													<li>ComponentSpacer</li>
+												</thingDefs>
+											</filter>
+											<count>2</count>
+										</li>
+										<li>
+											<filter>
+											  <thingDefs>
+												<li>VFE_LargeVanometricPowerCell</li>
+											  </thingDefs>
+											</filter>
+											<count>2</count>
+										</li>
+									</ingredients> 
+								</value>
+							</li>
+							
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/RecipeDef[defName="WTHExCore_Craft_VanometricModule_VFE_LV"]/fixedIngredientFilter</xpath>
+								<value>
+									<fixedIngredientFilter>
+										<thingDefs>
+											<li>VFE_LargeVanometricPowerCell</li>
+											<li>ComponentSpacer</li>
+											<li>WTH_MechanoidParts</li>
+											<li>WTH_MechanoidChip</li>
+										</thingDefs>
+									</fixedIngredientFilter>
+								</value>
+							</li>			
+						</operations>						
+					</match>
+				</li> 
+			</operations>
+		</match>
+	</Operation>		
+</Patch>

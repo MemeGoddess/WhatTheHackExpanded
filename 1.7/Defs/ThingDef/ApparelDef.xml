@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <!-- Electromagnetic Shield Belt -->
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>WTHExCore_ElectromagneticShieldBelt</defName>
+    <label>Electromagnetic Shield Belt</label>
+    <description>A design of this type never entered production when it was intended for a biological soldier. Mixing permanent electromaginetic field with anti-psionic emmiter was a recipe for quick stroke. Only the technology of the Empire in combination with subsystems removed from mechanoids made such a thing possible. Just like a conventional shield belt we know and love, this variant can be worn on top of any armor. This one protects the owner from EMP attacks.</description>
+	<thingClass>Apparel</thingClass>
+    <graphicData>
+      <texPath>Things/Rare/Apparel/ElectromagneticShieldbelt</texPath>
+	  <shaderType>TransparentPostLight</shaderType>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <statBases>
+	  <MarketValue>2000</MarketValue>
+      <Mass>3</Mass>
+      <Flammability>0.4</Flammability>
+      <EnergyShieldRechargeRate>0.2</EnergyShieldRechargeRate>
+      <EnergyShieldEnergyMax>3.0</EnergyShieldEnergyMax>
+      <EquipDelay>5</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <PsychicSensitivity>-0.90</PsychicSensitivity>
+    </equippedStatOffsets>
+    <thingSetMakerTags Inherit="False">
+      <li>RewardStandardMidFreq</li>
+	  <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+    <thingCategories Inherit="False">
+	  <li>Artifacts</li>
+      <li>ApparelUtility</li>
+    </thingCategories>
+    <techLevel>Spacer</techLevel>
+    <tradeTags>
+      <li>Artifact</li>
+    </tradeTags>
+    <apparel>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <careIfDamaged>false</careIfDamaged>
+      <wearPerDay>0</wearPerDay>
+      <bodyPartGroups>
+        <li>Waist</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Belt</li>
+      </layers>
+      <tags>
+        <li>BeltDefense</li>
+      </tags>
+ <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(0.33,0.33,0.33,1)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(0.65,0.65,0.65,1)</only>
+        </li>
+        <li>
+          <weight>6</weight>
+          <min>(0.3,0.3,0.3,1)</min>
+          <max>(0.5,0.5,0.5,1)</max>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(0.9,0.9,0.9,1)</only>
+        </li>
+      </options>
+    </colorGenerator>
+<smeltable>false</smeltable>
+ <comps>
+      <li Class="WTHExCore.CompProperties_ElectromagneticShieldBelt">
+		<energyLossPerDamage>0.02</energyLossPerDamage>
+		<empDrainMultiplier>1.5</empDrainMultiplier>
+	</li>
+    </comps>
+    <allowedArchonexusCount>1</allowedArchonexusCount>
+  </ThingDef>
+</Defs>

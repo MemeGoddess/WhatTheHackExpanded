@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <!-- Plasmoid Fuel Reserve --> 
+  <ThingDef>
+    <defName>WTHExCore_MechBatteryCharger</defName>
+    <label>Plasmoid Fuel Reserve</label>
+    <description>This little can contains an electrically charged blend of plasmoids. While humanoid robots can take it orally, those more vehicle-like should pour it to emergency fuel tank. Less standard models are supported as well: package contains small amount of nanites, which will transport the plasmoid to the nearest detected power cor if necessary. WARNING! Mechanoids usually consider this “drink” to be the best that has happened to them since construction. Those with speech protocols may try to persuade living creatures to try it. Never listen to overloaded machines. Store the decoction away from children.</description>
+    <graphicData>
+      <texPath>Things/Items/PlasmoidFuelReserve</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <useHitPoints>true</useHitPoints>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <selectable>true</selectable>
+    <statBases>
+	  <WorkToMake>7000</WorkToMake>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.6</Mass>
+      <Flammability>1.0</Flammability>
+	  <DeteriorationRate>2.0</DeteriorationRate>
+	  <SellPriceFactor>0.70</SellPriceFactor>
+	</statBases>
+    <altitudeLayer>Item</altitudeLayer>
+    <stackLimit>25</stackLimit>
+    <tickerType>Rare</tickerType>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <alwaysHaulable>true</alwaysHaulable>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+    </comps>
+    <pathCost>14</pathCost>
+    <resourceReadoutPriority>Last</resourceReadoutPriority>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <uiIconForStackCount>1</uiIconForStackCount>
+    <ingestible>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <maxNumToIngestAtOnce>1</maxNumToIngestAtOnce>
+      <optimalityOffsetHumanlikes>16</optimalityOffsetHumanlikes>
+    </ingestible>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <intricate>true</intricate>
+  </ThingDef>
+</Defs>

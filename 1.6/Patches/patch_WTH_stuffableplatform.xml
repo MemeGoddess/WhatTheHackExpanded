@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+	
+    <Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>What the Hack?! (Continued)</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<success>Normal</success>
+			<operations>
+				<li Class="PatchOperationAdd">
+                    <xpath>/Defs/ThingDef[defName="WTH_MechanoidPlatform"]</xpath>
+                    <value>
+                        <stuffCategories>
+                        <li>Metallic</li>
+                        </stuffCategories>
+                        <costStuffCount>100</costStuffCount>
+                    </value>
+                </li>
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/ThingDef[defName="WTH_MechanoidPlatform"]/costList</xpath>
+                    <value>
+                        <costList>
+                        <Steel>25</Steel>
+                        <ComponentIndustrial>6</ComponentIndustrial>
+                        </costList>
+                    </value>
+                </li>
+            </operations>
+        </match>
+    </Operation>
+</Patch>

@@ -1,0 +1,1199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <!-- Vanometric Module(Small) -->
+  <RecipeDef ParentName="WTH_Craft_Module_Base">
+	<defName>WTHExCore_Craft_VanometricModule_VFE_SV</defName>
+	<label>craft vanometric module from small</label>
+	<description>Craft a vanometric power cell module from small vanometric</description>
+	<ingredients>
+		<li>
+			<filter>
+			  <thingDefs>
+				<li>WTH_MechanoidChip</li>
+			  </thingDefs>
+			</filter>
+			<count>5</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidParts</li>
+				</thingDefs>
+			</filter>
+			<count>5</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>ComponentSpacer</li>
+				</thingDefs>
+			</filter>
+			<count>1</count>
+		</li>
+		<li>
+			<filter>
+			  <thingDefs>
+				<li>VanometricPowerCell</li>
+			  </thingDefs>
+			</filter>
+			<count>1</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>VanometricPowerCell</li>
+			<li>ComponentSpacer</li>
+			<li>WTH_MechanoidParts</li>
+			<li>WTH_MechanoidChip</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTH_VanometricModule>1</WTH_VanometricModule>
+	</products>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTH_VanometricModule</researchPrerequisite>
+  </RecipeDef>
+  
+  <!-- Vanometric Module(Large) -->
+  <RecipeDef ParentName="WTH_Craft_Module_Base">
+	<defName>WTHExCore_Craft_VanometricModule_VFE_LV</defName>
+	<label>craft vanometric module from large</label>
+	<description>Craft a vanometric power cell module from large vanometric</description>
+	<ingredients>
+		<li>
+			<filter>
+			  <thingDefs>
+				<li>WTH_MechanoidChip</li>
+			  </thingDefs>
+			</filter>
+			<count>10</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidParts</li>
+				</thingDefs>
+			</filter>
+			<count>10</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>ComponentSpacer</li>
+				</thingDefs>
+			</filter>
+			<count>2</count>
+		</li>
+		<li>
+			<filter>
+			  <thingDefs>
+				<li>VanometricPowerCell</li>
+			  </thingDefs>
+			</filter>
+			<count>2</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>VanometricPowerCell</li>
+			<li>ComponentSpacer</li>
+			<li>WTH_MechanoidParts</li>
+			<li>WTH_MechanoidChip</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTH_VanometricModule>2</WTH_VanometricModule>
+	</products>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTH_VanometricModule</researchPrerequisite>
+  </RecipeDef>
+
+  <!-- EMP launcher -->
+  <RecipeDef>
+    <defName>WTHExCore_Craft_EMP_Launcher</defName>
+    <label>Craft EMP launcher</label>
+    <workAmount>10000</workAmount>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Steel</li>
+				</thingDefs>
+			</filter>
+			<count>75</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>ComponentIndustrial</li>
+				</thingDefs>
+			</filter>
+			<count>8</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>Steel</li>
+			<li>ComponentIndustrial</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <Gun_EmpLauncher>1</Gun_EmpLauncher>
+	</products>
+    <skillRequirements>
+  	  <Crafting>4</Crafting>
+    </skillRequirements>
+    <researchPrerequisite>MicroelectronicsBasics</researchPrerequisite>
+  </RecipeDef>
+
+  <!-- EMP grenades -->
+  <RecipeDef>
+    <defName>WTHExCore_Craft_Weapon_GrenadeEMP</defName>
+    <label>Craft EMP grenades</label>
+    <workAmount>8000</workAmount>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Steel</li>
+				</thingDefs>
+			</filter>
+			<count>20</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>ComponentIndustrial</li>
+				</thingDefs>
+			</filter>
+			<count>6</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>Steel</li>
+			<li>ComponentIndustrial</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <Weapon_GrenadeEMP>1</Weapon_GrenadeEMP>
+	</products>
+    <researchPrerequisite>MicroelectronicsBasics</researchPrerequisite>
+  </RecipeDef>
+
+  <!-- EMP shell --> 
+  <RecipeDef>
+    <defName>WTHExCore_Craft_Shell_EMP</defName>
+    <label>Craft EMP shell</label>
+    <workAmount>300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Steel</li>
+				</thingDefs>
+			</filter>
+			<count>25</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>ComponentIndustrial</li>
+				</thingDefs>
+			</filter>
+			<count>2</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>Steel</li>
+			<li>ComponentIndustrial</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <Shell_EMP>1</Shell_EMP>
+	</products>
+    <skillRequirements>
+  	  <Crafting>4</Crafting>
+    </skillRequirements>
+    <researchPrerequisite>MicroelectronicsBasics</researchPrerequisite>
+  </RecipeDef>
+  
+  <!-- Solar Module --> 
+  <RecipeDef ParentName="WTH_Craft_Module_Base">
+	<defName>WTHExCore_Craft_SolarModule</defName>
+	<label>Craft Solar Module</label>
+	<description>Make a module that charges the mechanoid when the sun is up.</description>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Steel</li>
+				</thingDefs>
+			</filter>
+			<count>100</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Plasteel</li>
+				</thingDefs>
+			</filter>
+			<count>10</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidParts</li>
+				</thingDefs>
+			</filter>
+			<count>20</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidChip</li>
+				</thingDefs>
+			</filter>
+			<count>1</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>Steel</li>
+			<li>Plasteel</li>
+			<li>WTH_MechanoidChip</li>
+			<li>WTH_MechanoidParts</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTHExCore_SolarModule>1</WTHExCore_SolarModule>
+	</products>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTHExCore_SolarModule</researchPrerequisite>
+  </RecipeDef>
+  
+  <!-- Install Solar Module --> 
+  <RecipeDef>
+		<defName>WTHExCore_InstallSolarModule</defName>
+		<label>Install Solar Module</label>
+		<description>Install a Solar Module.</description>
+		<workerClass>WhatTheHack.Recipes.Recipe_ModifyMechanoid</workerClass>
+		<jobString>Installing Solar Module.</jobString>
+		<workAmount>5000</workAmount>
+		<surgerySuccessChanceFactor>1.3</surgerySuccessChanceFactor>
+		<deathOnFailedSurgeryChance>0.05</deathOnFailedSurgeryChance>
+		<skillRequirements>
+			<Crafting>5</Crafting>
+			<Intellectual>5</Intellectual>
+		</skillRequirements>
+		<workSkill>Intellectual</workSkill>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>WTHExCore_SolarModule</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>		
+		<appliedOnFixedBodyParts>
+			<li>Reactor</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>WTHExCore_SolarModule</addsHediff>
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Recipe">
+				<requireBed>true</requireBed>
+			</li>
+		</modExtensions>
+	</RecipeDef>
+  
+  <!-- Self-Retainment Mechanite Package --> 
+  <RecipeDef>
+		<defName>WTHExCore_InstallSelfRetainmentMechanitePackage</defName>
+		<label>Install Self-Retainment Mechanite Package</label>
+		<description>Make a module that takes care of self-maintenance.</description>
+		<workerClass>WhatTheHack.Recipes.Recipe_ModifyMechanoid</workerClass>
+		<jobString>Installing self-maintenance mechanite.</jobString>
+		<workAmount>5000</workAmount>
+		<surgerySuccessChanceFactor>1.3</surgerySuccessChanceFactor>
+		<deathOnFailedSurgeryChance>0.05</deathOnFailedSurgeryChance>
+		<skillRequirements>
+			<Crafting>5</Crafting>
+			<Intellectual>5</Intellectual>
+		</skillRequirements>
+		<workSkill>Intellectual</workSkill>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>WTHExCore_Craft_SelfRetainmentMechanitePackage</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>		
+		<appliedOnFixedBodyParts>
+			<li>Reactor</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>WTHExCore_Craft_SelfRetainmentMechanitePackage</addsHediff>
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Recipe">
+				<requireBed>true</requireBed>
+			</li>
+		</modExtensions>
+  </RecipeDef>
+
+  <!-- Mining Module --> 
+  <RecipeDef ParentName="WTH_Craft_Module_Base">
+	<defName>WTHExCore_Craft_MiningModule</defName>
+	<label>Craft Mining Module</label>
+	<description>Make a module that enables a mechanoid to mine and use deep drills.</description>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Plasteel</li>
+				</thingDefs>
+			</filter>
+			<count>50</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>ComponentSpacer</li>
+				</thingDefs>
+			</filter>
+			<count>2</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidParts</li>
+				</thingDefs>
+			</filter>
+			<count>10</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidChip</li>
+				</thingDefs>
+			</filter>
+			<count>2</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>Plasteel</li>
+			<li>ComponentSpacer</li>
+			<li>WTH_MechanoidChip</li>
+			<li>WTH_MechanoidParts</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTHExCore_MiningModule>1</WTHExCore_MiningModule>
+	</products>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTH_WorkModules</researchPrerequisite>
+  </RecipeDef>  
+
+  <!-- Install Mining Module -->
+  <RecipeDef>
+		<defName>WTHExCore_InstallMiningModule</defName>
+		<label>Install Mining Module</label>
+		<description>Install a Mining Module.</description>
+		<workerClass>WhatTheHack.Recipes.Recipe_ModifyMechanoid_WorkModule</workerClass>
+		<jobString>Installing Mining Module.</jobString>
+		<workAmount>5000</workAmount>
+		<surgerySuccessChanceFactor>1.3</surgerySuccessChanceFactor>
+		<deathOnFailedSurgeryChance>0.05</deathOnFailedSurgeryChance>
+		<skillRequirements>
+			<Crafting>5</Crafting>
+			<Intellectual>5</Intellectual>
+		</skillRequirements>
+		<workSkill>Intellectual</workSkill>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>WTHExCore_MiningModule</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>		
+		<appliedOnFixedBodyParts>
+			<li>Reactor</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>WTHExCore_MiningModule</addsHediff>
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Recipe">
+				<requireBed>true</requireBed>
+			</li>
+		</modExtensions>
+  </RecipeDef>
+  
+  <!-- EMP Burst Module -->
+  <RecipeDef ParentName="WTH_Craft_Module_Base">
+	<defName>WTHExCore_Craft_EMPBurstModule</defName>
+	<label>Craft EMP Burst Module</label>
+	<description>Make a module that disables any other mechanoid (not including itself) when activated. Drains Electricity from mechanoid when you use it.</description>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Uranium</li>
+				</thingDefs>
+			</filter>
+			<count>30</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Plasteel</li>
+				</thingDefs>
+			</filter>
+			<count>20</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>ComponentSpacer</li>
+				</thingDefs>
+			</filter>
+			<count>10</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidParts</li>
+				</thingDefs>
+			</filter>
+			<count>5</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>Plasteel</li>
+			<li>ComponentSpacer</li>
+			<li>WTH_MechanoidChip</li>
+			<li>WTH_MechanoidParts</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTHExCore_EMPBurstModule>1</WTHExCore_EMPBurstModule>
+	</products>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTHExCore_EMPBurstModule</researchPrerequisite>
+  </RecipeDef>
+
+  <!-- Install EMP Burst Module -->
+  <RecipeDef>
+		<defName>WTHExCore_InstallEMPBurstModule</defName>
+		<label>Install EMP Burst Module</label>
+		<description>Install a EMP Burst Module.</description>
+		<workerClass>WhatTheHack.Recipes.Recipe_ModifyMechanoid_WorkModule</workerClass>
+		<jobString>Installing EMP Burst Module.</jobString>
+		<workAmount>5000</workAmount>
+		<surgerySuccessChanceFactor>1.3</surgerySuccessChanceFactor>
+		<deathOnFailedSurgeryChance>0.05</deathOnFailedSurgeryChance>
+		<skillRequirements>
+			<Crafting>5</Crafting>
+			<Intellectual>5</Intellectual>
+		</skillRequirements>
+		<workSkill>Intellectual</workSkill>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>WTHExCore_EMPBurstModule</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>		
+		<appliedOnFixedBodyParts>
+			<li>Reactor</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>WTHExCore_EMPBurstModule</addsHediff>
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Recipe">
+				<requireBed>true</requireBed>
+			</li>
+		</modExtensions>
+  </RecipeDef>
+
+  <!-- Crafting Module -->
+  <RecipeDef ParentName="WTH_Craft_Module_Base">
+	<defName>WTHExCore_Craft_CraftingModule</defName>
+	<label>Craft Crafting Module</label>
+	<description>Make a module that enables crafting for mechanoids.</description>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Plasteel</li>
+				</thingDefs>
+			</filter>
+			<count>30</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>ComponentSpacer</li>
+				</thingDefs>
+			</filter>
+			<count>4</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidParts</li>
+				</thingDefs>
+			</filter>
+			<count>10</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidChip</li>
+				</thingDefs>
+			</filter>
+			<count>3</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>Plasteel</li>
+			<li>ComponentSpacer</li>
+			<li>WTH_MechanoidChip</li>
+			<li>WTH_MechanoidParts</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTHExCore_CraftingModule>1</WTHExCore_CraftingModule>
+	</products>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTH_WorkModules</researchPrerequisite>
+  </RecipeDef>
+
+  <!-- Install Crafting Module -->
+  <RecipeDef>
+		<defName>WTHExCore_InstallCraftingModule</defName>
+		<label>Install Crafting Module</label>
+		<description>Install a Crafting Module.</description>
+		<workerClass>WhatTheHack.Recipes.Recipe_ModifyMechanoid_WorkModule</workerClass>
+		<jobString>Installing Crafting Module.</jobString>
+		<workAmount>5000</workAmount>
+		<surgerySuccessChanceFactor>1.3</surgerySuccessChanceFactor>
+		<deathOnFailedSurgeryChance>0.05</deathOnFailedSurgeryChance>
+		<skillRequirements>
+			<Crafting>5</Crafting>
+			<Intellectual>5</Intellectual>
+		</skillRequirements>
+		<workSkill>Intellectual</workSkill>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>WTHExCore_CraftingModule</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>		
+		<appliedOnFixedBodyParts>
+			<li>Reactor</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>WTHExCore_CraftingModule</addsHediff>
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Recipe">
+				<requireBed>true</requireBed>
+			</li>
+		</modExtensions>
+  </RecipeDef>
+  
+  <!-- Plasmoid Fuel Reserve -->
+  <RecipeDef>
+	<defName>WTHExCore_Craft_MechBatteryCharger</defName>
+	<label>Craft Plasmoid Fuel Reserve</label>
+	<description>Make a portable, consumable energy source. Designed for mechanoids only, not very healthy for humans.</description>
+	<jobString>Craft Plasmoid Fuel Reserve.</jobString>
+    <workAmount>3000</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Steel</li>
+				</thingDefs>
+			</filter>
+			<count>30</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Plasteel</li>
+				</thingDefs>
+			</filter>
+			<count>10</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Chemfuel</li>
+				</thingDefs>
+			</filter>
+			<count>20</count>
+		</li>
+	</ingredients>
+	<recipeUsers>
+		<li>TableMachining</li>
+	</recipeUsers>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>Steel</li>
+			<li>Plasteel</li>
+			<li>ComponentIndustrial</li>
+			<li>Uranium</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTHExCore_MechBatteryCharger>1</WTHExCore_MechBatteryCharger>
+	</products>
+	<skillRequirements>
+		<Crafting>8</Crafting>
+		<Intellectual>8</Intellectual>
+	</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTHExCore_MechBatteryCharger</researchPrerequisite>
+  </RecipeDef>  
+  
+  <!-- Plasmoid Fuel Reserve(Bulk) -->
+  <RecipeDef>
+	<defName>WTHExCore_Craft_MechBatteryCharger_Bulk</defName>
+	<label>Craft Plasmoid Fuel Reserve x4</label>
+	<description>Make a portable, consumable energy source. Designed for mechanoids only, not very healthy for humans.</description>
+	<jobString>Craft Plasmoid Fuel Reserve x4.</jobString>
+    <workAmount>10000</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Steel</li>
+				</thingDefs>
+			</filter>
+			<count>120</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Plasteel</li>
+				</thingDefs>
+			</filter>
+			<count>40</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Chemfuel</li>
+				</thingDefs>
+			</filter>
+			<count>80</count>
+		</li>
+	</ingredients>
+	<recipeUsers>
+		<li>TableMachining</li>
+	</recipeUsers>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>Steel</li>
+			<li>Plasteel</li>
+			<li>ComponentIndustrial</li>
+			<li>Uranium</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTHExCore_MechBatteryCharger>4</WTHExCore_MechBatteryCharger>
+	</products>
+	<skillRequirements>
+		<Crafting>8</Crafting>
+		<Intellectual>8</Intellectual>
+	</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTHExCore_MechBatteryCharger</researchPrerequisite>
+  </RecipeDef>
+  
+  <!-- Nursing Arm -->
+  <RecipeDef ParentName="WTH_Craft_Module_Base">
+	<defName>WTHExCore_Craft_NursingArm</defName>
+	<label>Craft Nursing Arm</label>
+	<description>Make a module that allows mechanoid to tend wounds. It is not advanced enough to perform surgery.</description>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Plasteel</li>
+				</thingDefs>
+			</filter>
+			<count>25</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidParts</li>
+				</thingDefs>
+			</filter>
+			<count>10</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidChip</li>
+				</thingDefs>
+			</filter>
+			<count>2</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>Plasteel</li>
+			<li>WTH_MechanoidChip</li>
+			<li>WTH_MechanoidParts</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTHExCore_NursingArm>1</WTHExCore_NursingArm>
+	</products>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTHExCore_NursingArm</researchPrerequisite>
+  </RecipeDef>  
+  
+  <!-- Install Nursing Arm -->
+  <RecipeDef>
+	<defName>WTHExCore_InstallNursingArm</defName>
+	<label>Install Nursing Arm</label>
+	<description>Install a Nursing Arm.</description>
+	<workerClass>WhatTheHack.Recipes.Recipe_ModifyMechanoid_WorkModule</workerClass>
+	<jobString>Installing nursing arm.</jobString>
+	<workAmount>3000</workAmount>
+	<surgerySuccessChanceFactor>1.3</surgerySuccessChanceFactor>
+	<deathOnFailedSurgeryChance>0.1</deathOnFailedSurgeryChance>
+	<skillRequirements>
+		<Crafting>5</Crafting>
+		<Intellectual>5</Intellectual>
+	</skillRequirements>
+	<workSkill>Intellectual</workSkill>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTHExCore_NursingArm</li>
+				</thingDefs>
+			</filter>
+			<count>1</count>
+		</li>
+	</ingredients>		
+	<appliedOnFixedBodyParts>
+		<li>MechanicalShoulder</li>
+	</appliedOnFixedBodyParts>
+	<addsHediff>WTHExCore_NursingArm</addsHediff>
+	<modExtensions>
+		<li Class="WhatTheHack.DefModExtension_Recipe">
+			<requireBed>true</requireBed>
+			<needsFixedBodyPart>true</needsFixedBodyPart>
+		</li>
+	</modExtensions>
+  </RecipeDef>
+  
+  <!-- Maintaining Arm -->
+  <RecipeDef ParentName="WTH_Craft_Module_Base">
+	<defName>WTHExCore_Craft_MaintainingArm</defName>
+	<label>Craft Maintaining Arm</label>
+	<description>Make a module that scans for damaged structures or modules and repairs them.</description>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Plasteel</li>
+				</thingDefs>
+			</filter>
+			<count>25</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidParts</li>
+				</thingDefs>
+			</filter>
+			<count>10</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidChip</li>
+				</thingDefs>
+			</filter>
+			<count>2</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>Plasteel</li>
+			<li>WTH_MechanoidChip</li>
+			<li>WTH_MechanoidParts</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTHExCore_MaintainingArm>1</WTHExCore_MaintainingArm>
+	</products>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTHExCore_MaintainingArm</researchPrerequisite>
+  </RecipeDef>  
+  
+  <!-- Install Maintaining Arm -->
+  <RecipeDef>
+	<defName>WTHExCore_InstallMaintainingArm</defName>
+	<label>Install Maintaining Arm</label>
+	<description>Install a Maintaining Arm.</description>
+	<workerClass>WhatTheHack.Recipes.Recipe_ModifyMechanoid_WorkModule</workerClass>
+	<jobString>Installing Maintaining Arm.</jobString>
+	<workAmount>3000</workAmount>
+	<surgerySuccessChanceFactor>1.3</surgerySuccessChanceFactor>
+	<deathOnFailedSurgeryChance>0.1</deathOnFailedSurgeryChance>
+	<skillRequirements>
+		<Crafting>5</Crafting>
+		<Intellectual>5</Intellectual>
+	</skillRequirements>
+	<workSkill>Intellectual</workSkill>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTHExCore_MaintainingArm</li>
+				</thingDefs>
+			</filter>
+			<count>1</count>
+		</li>
+	</ingredients>		
+	<appliedOnFixedBodyParts>
+		<li>MechanicalShoulder</li>
+	</appliedOnFixedBodyParts>
+	<addsHediff>WTHExCore_MaintainingArm</addsHediff>
+	<modExtensions>
+		<li Class="WhatTheHack.DefModExtension_Recipe">
+			<requireBed>true</requireBed>
+			<needsFixedBodyPart>true</needsFixedBodyPart>
+		</li>
+	</modExtensions>
+  </RecipeDef>
+  
+  <!-- Rescue Module --> 
+  <RecipeDef ParentName="WTH_Craft_Module_Base">
+	<defName>WTHExCore_Craft_RescueModule</defName>
+	<label>Craft Rescue Module</label>
+	<description>Make a module that allows mechanoids to rescue injured pawns</description>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidChip</li>
+				</thingDefs>
+			</filter>
+			<count>3</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Plasteel</li>
+				</thingDefs>
+			</filter>
+			<count>40</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>ComponentSpacer</li>
+				</thingDefs>
+			</filter>
+			<count>3</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidParts</li>
+				</thingDefs>
+			</filter>
+			<count>10</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>WTH_MechanoidChip</li>
+			<li>Plasteel</li>
+			<li>ComponentSpacer</li>
+			<li>WTH_MechanoidParts</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTHExCore_RescueModule>1</WTHExCore_RescueModule>
+	</products>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTHExCore_RescueModule</researchPrerequisite>
+  </RecipeDef>
+  
+  <!-- Install Rescue Module --> 
+  <RecipeDef>
+		<defName>WTHExCore_InstallRescueModule</defName>
+		<label>Install Rescue Module</label>
+		<description>Install a Rescue Module.</description>
+		<workerClass>WhatTheHack.Recipes.Recipe_ModifyMechanoid_WorkModule</workerClass>
+		<jobString>Installing Rescue Module.</jobString>
+		<workAmount>5000</workAmount>
+		<surgerySuccessChanceFactor>1.3</surgerySuccessChanceFactor>
+		<deathOnFailedSurgeryChance>0.05</deathOnFailedSurgeryChance>
+		<skillRequirements>
+			<Crafting>5</Crafting>
+			<Intellectual>5</Intellectual>
+		</skillRequirements>
+		<workSkill>Intellectual</workSkill>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>WTHExCore_RescueModule</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>		
+		<appliedOnFixedBodyParts>
+			<li>Reactor</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>WTHExCore_RescueModule</addsHediff>
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Recipe">
+				<requireBed>true</requireBed>
+			</li>
+		</modExtensions>
+  </RecipeDef>
+  
+
+  
+
+  
+  <!-- Gastro Module --> 
+  <RecipeDef ParentName="WTH_Craft_Module_Base">
+	<defName>WTHExCore_Craft_GastroModule</defName>
+	<label>Craft Gastro Module</label>
+	<description>Make a module that allows mechanoids to cook</description>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidChip</li>
+				</thingDefs>
+			</filter>
+			<count>2</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Plasteel</li>
+				</thingDefs>
+			</filter>
+			<count>30</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Steel</li>
+				</thingDefs>
+			</filter>
+			<count>20</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidParts</li>
+				</thingDefs>
+			</filter>
+			<count>40</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>WTH_MechanoidChip</li>
+			<li>Plasteel</li>
+			<li>Steel</li>
+			<li>WTH_MechanoidParts</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTHExCore_GastroModule>1</WTHExCore_GastroModule>
+	</products>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTHExCore_GastroModule</researchPrerequisite>
+  </RecipeDef>
+  
+  <!-- Install Gastro Module --> 
+  <RecipeDef>
+		<defName>WTHExCore_InstallGastroModule</defName>
+		<label>Install Gastro Module</label>
+		<description>Install a Gastro Module.</description>
+		<workerClass>WhatTheHack.Recipes.Recipe_ModifyMechanoid_WorkModule</workerClass>
+		<jobString>Installing Gastro Module.</jobString>
+		<workAmount>5000</workAmount>
+		<surgerySuccessChanceFactor>1.3</surgerySuccessChanceFactor>
+		<deathOnFailedSurgeryChance>0.05</deathOnFailedSurgeryChance>
+		<skillRequirements>
+			<Crafting>5</Crafting>
+			<Intellectual>5</Intellectual>
+		</skillRequirements>
+		<workSkill>Intellectual</workSkill>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>WTHExCore_GastroModule</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>		
+		<appliedOnFixedBodyParts>
+			<li>Reactor</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>WTHExCore_GastroModule</addsHediff>
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Recipe">
+				<requireBed>true</requireBed>
+			</li>
+		</modExtensions>
+  </RecipeDef>
+  
+  <!-- Husbandry Arm -->
+  <RecipeDef ParentName="WTH_Craft_Module_Base">
+	<defName>WTHExCore_Craft_HusbandryArm</defName>
+	<label>Craft Husbandry Arm</label>
+	<description>Make a module that lets mechanoids harvest animal products</description>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>Steel</li>
+				</thingDefs>
+			</filter>
+			<count>150</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>ComponentIndustrial</li>
+				</thingDefs>
+			</filter>
+			<count>4</count>
+		</li>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTH_MechanoidParts</li>
+				</thingDefs>
+			</filter>
+			<count>25</count>
+		</li>
+	</ingredients>
+	<fixedIngredientFilter>
+		<thingDefs>
+			<li>Steel</li>
+			<li>ComponentIndustrial</li>
+			<li>WTH_MechanoidParts</li>
+		</thingDefs>
+	</fixedIngredientFilter>
+	<products>
+	  <WTHExCore_HusbandryArm>1</WTHExCore_HusbandryArm>
+	</products>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+	<workSkill>Crafting</workSkill>
+	<researchPrerequisite>WTHExCore_HusbandryArm</researchPrerequisite>
+  </RecipeDef>  
+  
+  <!-- Install Husbandry Arm -->
+  <RecipeDef>
+	<defName>WTHExCore_InstallHusbandryArm</defName>
+	<label>Install Husbandry Arm</label>
+	<description>Install a Husbandry Arm.</description>
+	<workerClass>WhatTheHack.Recipes.Recipe_ModifyMechanoid_WorkModule</workerClass>
+	<jobString>Installing Husbandry Arm.</jobString>
+	<workAmount>3000</workAmount>
+	<surgerySuccessChanceFactor>1.3</surgerySuccessChanceFactor>
+	<deathOnFailedSurgeryChance>0.1</deathOnFailedSurgeryChance>
+	<skillRequirements>
+		<Crafting>5</Crafting>
+		<Intellectual>5</Intellectual>
+	</skillRequirements>
+	<workSkill>Intellectual</workSkill>
+	<ingredients>
+		<li>
+			<filter>
+				<thingDefs>
+					<li>WTHExCore_HusbandryArm</li>
+				</thingDefs>
+			</filter>
+			<count>1</count>
+		</li>
+	</ingredients>		
+    <appliedOnFixedBodyParts>
+	    <li>MechanicalShoulder</li>
+	</appliedOnFixedBodyParts>
+	<addsHediff>WTHExCore_HusbandryArm</addsHediff>
+	<modExtensions>
+		<li Class="WhatTheHack.DefModExtension_Recipe">
+			<requireBed>true</requireBed>
+			<needsFixedBodyPart>true</needsFixedBodyPart>
+		</li>
+	</modExtensions>
+  </RecipeDef>
+</Defs>

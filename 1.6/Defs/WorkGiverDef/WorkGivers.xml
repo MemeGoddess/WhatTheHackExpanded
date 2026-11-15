@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <!-- Rescue -->
+  <WorkGiverDef>
+    <defName>Haul_Humanlike</defName>
+    <label>haul general humanlike</label>
+    <giverClass>WTHExCore.Module.WorkGiver_HaulHumanlike</giverClass>
+    <workType>WTHExCore_Rescue</workType>
+    <verb>Rescue</verb>
+    <gerund>Rescue</gerund>
+    <priorityInType>80</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+  
+   <WorkGiverDef>
+    <defName>Haul_Animal</defName>
+    <label>haul general animal</label>
+    <giverClass>WTHExCore.Module.WorkGiver_HaulAnimal</giverClass>
+    <workType>WTHExCore_Rescue</workType>
+    <verb>Rescue</verb>
+    <gerund>Rescue</gerund>
+    <priorityInType>40</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+  
+  <!-- Husbandry -->
+  <WorkGiverDef>
+    <defName>Husbandry_Milk</defName>
+    <label>Milk animals</label>
+    <giverClass>WorkGiver_Milk</giverClass>
+    <workType>WTHExCore_Husbandry</workType>
+    <verb>Husbandry</verb>
+    <gerund>Husbandry</gerund>
+    <priorityInType>80</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+  
+   <WorkGiverDef>
+    <defName>Husbandry_Shear</defName>
+    <label>Shear animals</label>
+    <giverClass>WorkGiver_Shear</giverClass>
+    <workType>WTHExCore_Husbandry</workType>
+    <verb>Husbandry</verb>
+    <gerund>Husbandry</gerund>
+    <priorityInType>40</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+  
+  <!-- Gastro -->
+  <WorkGiverDef>
+    <defName>Gastro_DoBillsBrew</defName>
+    <label>brew liquors</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>WTHExCore_Gastro</workType>
+    <priorityInType>200</priorityInType>
+    <fixedBillGiverDefs>
+      <li>Brewery</li>
+    </fixedBillGiverDefs>
+    <verb>brew</verb>
+    <gerund>brewing at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+  
+  <WorkGiverDef>
+    <defName>Gastro_FillFermentingBarrel</defName>
+    <label>Fill fermenting barrels</label>
+    <giverClass>WorkGiver_FillFermentingBarrel</giverClass>
+    <workType>WTHExCore_Gastro</workType>
+    <verb>Gastro</verb>
+    <gerund>Gastro</gerund>
+    <priorityInType>180</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+  
+  <WorkGiverDef>
+    <defName>Gastro_CookFillHopper</defName>
+    <label>fill food hoppers</label>
+    <giverClass>WorkGiver_CookFillHopper</giverClass>
+    <workType>WTHExCore_Gastro</workType>
+    <priorityInType>161</priorityInType>
+    <verb>fill</verb>
+    <gerund>filling</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+  
+  <WorkGiverDef>
+    <defName>Gastro_DoBillsCook</defName>
+    <label>Cook meals at stove</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>WTHExCore_Gastro</workType>
+    <priorityInType>159</priorityInType>
+    <fixedBillGiverDefs>
+      <li>ElectricStove</li>
+      <li>FueledStove</li>
+    </fixedBillGiverDefs>
+    <verb>cook</verb>
+    <gerund>Cooking at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+</Defs>

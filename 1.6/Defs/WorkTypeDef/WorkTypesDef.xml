@@ -1,0 +1,52 @@
+<Defs>
+    <!-- Rescue -->
+	<WorkTypeDef>
+		<defName>WTHExCore_Rescue</defName>
+		<labelShort>Rescue</labelShort>
+		<pawnLabel>Rescuer</pawnLabel>
+		<gerundLabel>Rescue</gerundLabel>
+		<description>Rescue people and animals</description>
+		<verb>Rescue</verb>
+		<naturalPriority>250</naturalPriority>
+		<requireCapableColonist>true</requireCapableColonist>
+		<visible>false</visible>
+		<workTags>
+		  <li>Hauling</li>
+		</workTags>
+	</WorkTypeDef>
+	
+	<!-- Husbandry -->
+	<WorkTypeDef>
+		<defName>WTHExCore_Husbandry</defName>
+		<labelShort>Husbandry</labelShort>
+		<pawnLabel>Livestock farmer</pawnLabel>
+		<gerundLabel>Husbandry</gerundLabel>
+		<description>Does milking and shearing</description>
+		<verb>Husbandry</verb>
+		<naturalPriority>250</naturalPriority>
+		<requireCapableColonist>true</requireCapableColonist>
+		<visible>false</visible>
+		<workTags>
+		  <li>Animals</li>
+		</workTags>
+	</WorkTypeDef>
+	
+	<!-- Gastro -->
+	<WorkTypeDef>
+		<defName>WTHExCore_Gastro</defName>
+		<labelShort>Gastro</labelShort>
+		<pawnLabel>Gastro</pawnLabel>
+		<gerundLabel>Gastro</gerundLabel>
+		<description>Cook the food and fill the ingredients</description>
+		<verb>Gastro</verb>
+		<naturalPriority>250</naturalPriority>
+		<requireCapableColonist>true</requireCapableColonist>
+		<visible>false</visible>
+		<relevantSkills>
+		  <li>Cooking</li>
+		</relevantSkills>
+		<workTags>
+		  <li>Cooking</li>
+		</workTags>
+	</WorkTypeDef>
+</Defs>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+	
+    <Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Combat Extended</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<success>Always</success>
+			<operations>
+				<!--<li Class="PatchOperationRemove">
+					<xpath>Defs/ThingDef[defName = "WTHExCore_ElectromagneticShieldBelt"]</xpath>
+				</li>-->
+				
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/RecipeDef[defName="WTHExCore_Craft_EMP_Launcher"]</xpath>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+	
+</Patch>

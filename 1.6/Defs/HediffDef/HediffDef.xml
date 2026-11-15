@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+	<!-- Solar module -->
+	<HediffDef>
+		<defName>WTHExCore_SolarModule</defName>
+		<label>Solar Module</label>
+		<description>Solar Module.</description>
+		<hediffClass>WTHExCore.Hediff_SolarModule</hediffClass>
+		<defaultLabelColor>(0.5, 0.5, 0.9)</defaultLabelColor>
+		<isBad>false</isBad>		
+		<stages>
+			<li>
+				<label>off</label> 
+			</li>
+			<li>
+				<label>on</label>
+				<minSeverity>1</minSeverity>
+				<statOffsets>
+					<WTH_PowerProduction>250</WTH_PowerProduction>
+				</statOffsets>
+			</li>
+		</stages>		
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Hediff">
+				<extraButcherProduct>WTHExCore_SolarModule</extraButcherProduct>
+				<canUninstall>true</canUninstall>
+				<powerProduction>0.25</powerProduction>
+			</li>
+		</modExtensions>
+	</HediffDef>
+
+	<!-- Self-Retainment Mechanite Package -->
+	<HediffDef>
+		<defName>WTHExCore_Craft_SelfRetainmentMechanitePackage</defName>
+		<label>Self-Retainment Mechanite Package</label>
+		<description>Self-Retainment Mechanite Package.</description>
+		<defaultLabelColor>(0.5, 0.5, 0.9)</defaultLabelColor>
+		<isBad>false</isBad>		
+		<stages>
+			<li>
+				<capMods>
+					<li>
+					  <capacity>Manipulation</capacity>
+					  <offset>-0.1</offset>
+					</li>
+				</capMods>  
+			</li>
+		</stages>		
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Hediff">
+				<extraButcherProduct>WTHExCore_Craft_SelfRetainmentMechanitePackage</extraButcherProduct>
+				<canUninstall>true</canUninstall>
+				<powerRateOffset>0.1</powerRateOffset>
+				<spawnChance>0.12</spawnChance>
+				<destroyOnDeathChance>0.8</destroyOnDeathChance>
+			</li>
+		</modExtensions>
+	</HediffDef>
+	
+	<!-- Mining Module -->
+	<HediffDef>
+		<defName>WTHExCore_MiningModule</defName>
+		<label>Mining Module</label>
+		<description>Mining Module.</description>
+		<defaultLabelColor>(0.5, 0.5, 0.9)</defaultLabelColor>
+		<isBad>false</isBad>	
+		<stages>
+			<li>
+				<capMods>
+					<li>
+					  <capacity>Manipulation</capacity>
+					  <offset>-0.1</offset>
+					</li>
+				</capMods>  
+			</li>
+		</stages>		
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Hediff">
+				<extraButcherProduct>WTHExCore_MiningModule</extraButcherProduct>
+				<canUninstall>true</canUninstall>
+				<destroyOnDeathChance>0.65</destroyOnDeathChance>
+			</li>
+			<li Class="WhatTheHack.DefModExtension_Hediff_WorkModule">
+				<workTypes>
+					<li>Mining</li>
+				</workTypes>
+				<skillLevel>10</skillLevel>
+			</li>
+		</modExtensions>
+	</HediffDef>
+	
+	<!-- EMP Burst Module -->
+	<HediffDef>
+		<defName>WTHExCore_EMPBurstModule</defName>
+		<label>EMP Burst Module</label>
+		<description>EMP Burst Module.</description>
+		<defaultLabelColor>(0.5, 0.5, 0.9)</defaultLabelColor>
+		<isBad>false</isBad>	
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Hediff">
+				<extraButcherProduct>WTHExCore_EMPBurstModule</extraButcherProduct>
+				<hasAbility>true</hasAbility>
+				<canUninstall>true</canUninstall>
+				<spawnChance>0.15</spawnChance>
+				<destroyOnDeathChance>1.0</destroyOnDeathChance>
+			</li>
+		</modExtensions>
+	</HediffDef>
+	
+	<!-- Crafting Module -->
+	<HediffDef>
+		<defName>WTHExCore_CraftingModule</defName>
+		<label>Crafting Module</label>
+		<description>Crafting module.</description>
+		<defaultLabelColor>(0.5, 0.5, 0.9)</defaultLabelColor>
+		<isBad>false</isBad>	
+		<stages>
+			<li>
+				<capMods>
+					<li>
+					  <capacity>Manipulation</capacity>
+					  <offset>-0.1</offset>
+					</li>
+				</capMods>  
+			</li>
+		</stages>		
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Hediff">
+				<extraButcherProduct>WTHExCore_CraftingModule</extraButcherProduct>
+				<canUninstall>true</canUninstall>
+				<destroyOnDeathChance>0.65</destroyOnDeathChance>
+			</li>
+			<li Class="WhatTheHack.DefModExtension_Hediff_WorkModule">
+				<workTypes>
+					<li>Crafting</li>
+				</workTypes>
+				<skillLevel>10</skillLevel>
+			</li>
+		</modExtensions>
+	</HediffDef>
+	
+	<!-- Nursing Arm -->
+	<HediffDef ParentName="AddedBodyPartBase">
+		<defName>WTHExCore_NursingArm</defName>
+		<label>Nursing Arm</label>
+		<description>Nursing Arm.</description>
+		<labelNoun>A Nursing Arm</labelNoun>
+		<isBad>false</isBad>
+		<addedPartProps>
+		  <solid>true</solid>
+		  <partEfficiency>0.8</partEfficiency>
+		</addedPartProps>
+		<comps>
+		  <li Class="HediffCompProperties_VerbGiver">
+			<tools>
+			  <li>
+				<label>fist</label>
+				<capacities>
+				  <li>Blunt</li>
+				</capacities>
+				<power>8</power>
+				<cooldownTime>2</cooldownTime>
+			  </li>
+			</tools>
+		  </li>
+		</comps>
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Hediff">
+				<extraButcherProduct>WTHExCore_NursingArm</extraButcherProduct>
+				<canUninstall>true</canUninstall>
+				<hasAbility>true</hasAbility>
+				<destroyOnDeathChance>0.75</destroyOnDeathChance>
+			</li>
+			<li Class="WhatTheHack.DefModExtension_Hediff_WorkModule">
+				<workTypes>
+					<li>Doctor</li>
+				</workTypes>
+				<skillLevel>15</skillLevel>
+			</li>
+		</modExtensions>
+	</HediffDef>
+	
+	<!-- Maintaining Arm -->
+	<HediffDef ParentName="AddedBodyPartBase">
+		<defName>WTHExCore_MaintainingArm</defName>
+		<label>Maintaining Arm</label>
+		<description>Maintaining Arm.</description>
+		<labelNoun>A Maintaining Arm</labelNoun>
+		<addedPartProps>
+		  <solid>true</solid>
+		  <partEfficiency>0.8</partEfficiency>
+		</addedPartProps>
+		<comps>
+		  <li Class="HediffCompProperties_VerbGiver">
+			<tools>
+			  <li>
+				<label>fist</label>
+				<capacities>
+				  <li>Blunt</li>
+				</capacities>
+				<power>8</power>
+				<cooldownTime>2</cooldownTime>
+			  </li>
+			</tools>
+		  </li>
+		</comps>		
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Hediff">
+				<extraButcherProduct>WTHExCore_MaintainingArm</extraButcherProduct>
+				<hasAbility>true</hasAbility>
+				<canUninstall>true</canUninstall>
+				<destroyOnDeathChance>0.75</destroyOnDeathChance>
+			</li>
+			<li Class="WhatTheHack.DefModExtension_Hediff_WorkModule">
+				<workTypes>
+					<li>Construction</li>
+				</workTypes>
+				<skillLevel>15</skillLevel>
+			</li>
+		</modExtensions>
+	</HediffDef>
+	
+	<!-- Husbandry Arm -->
+	<HediffDef ParentName="AddedBodyPartBase">
+		<defName>WTHExCore_HusbandryArm</defName>
+		<label>Husbandry Arm</label>
+		<description>Husbandry Arm.</description>
+		<labelNoun>A Husbandry Arm</labelNoun>
+		<addedPartProps>
+		  <solid>true</solid>
+		  <partEfficiency>0.2</partEfficiency>
+		</addedPartProps>
+		<comps>
+		  <li Class="HediffCompProperties_VerbGiver">
+			<tools>
+			  <li>
+				<label>fist</label>
+				<capacities>
+				  <li>Blunt</li>
+				</capacities>
+				<power>8</power>
+				<cooldownTime>2</cooldownTime>
+			  </li>
+			</tools>
+		  </li>
+		</comps>		
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Hediff">
+				<extraButcherProduct>WTHExCore_HusbandryArm</extraButcherProduct>
+				<hasAbility>true</hasAbility>
+				<canUninstall>true</canUninstall>
+				<destroyOnDeathChance>0.75</destroyOnDeathChance>
+			</li>
+			<li Class="WhatTheHack.DefModExtension_Hediff_WorkModule">
+				<workTypes>
+					<li>WTHExCore_Husbandry</li>
+				</workTypes>
+<!-- 				<skillLevel>20</skillLevel> -->
+			</li>
+		</modExtensions>
+	</HediffDef>
+	
+	<!-- Rescue Module -->
+	<HediffDef>
+		<defName>WTHExCore_RescueModule</defName>
+		<label>Rescue Module</label>
+		<description>Rescue module.</description>
+		<defaultLabelColor>(0.5, 0.5, 0.9)</defaultLabelColor>
+		<isBad>false</isBad>	
+		<stages>
+			<li>
+				<capMods>
+					<li>
+					  <capacity>Manipulation</capacity>
+					  <offset>-0.1</offset>
+					</li>
+				</capMods>  
+			</li>
+		</stages>		
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Hediff">
+				<extraButcherProduct>WTHExCore_RescueModule</extraButcherProduct>
+				<canUninstall>true</canUninstall>
+				<destroyOnDeathChance>0.65</destroyOnDeathChance>
+			</li>
+			<li Class="WhatTheHack.DefModExtension_Hediff_WorkModule">
+				<workTypes>
+					<li>WTHExCore_Rescue</li>
+				</workTypes>
+			</li>
+		</modExtensions>
+	</HediffDef>
+	
+	<!-- Gastro Module -->
+	<HediffDef>
+		<defName>WTHExCore_GastroModule</defName>
+		<label>Gastro Module</label>
+		<description>Gastro module.</description>
+		<defaultLabelColor>(0.5, 0.5, 0.9)</defaultLabelColor>
+		<isBad>false</isBad>	
+		<addedPartProps>
+		  <solid>true</solid>
+		  <partEfficiency>0.3</partEfficiency>
+		</addedPartProps>
+		<stages>
+			<li>
+				<capMods>
+					<li>
+					  <capacity>Manipulation</capacity>
+					  <offset>-0.1</offset>
+					</li>
+				</capMods>  
+			</li>
+		</stages>		
+		<modExtensions>
+			<li Class="WhatTheHack.DefModExtension_Hediff">
+				<extraButcherProduct>WTHExCore_GastroModule</extraButcherProduct>
+				<canUninstall>true</canUninstall>
+				<destroyOnDeathChance>0.65</destroyOnDeathChance>
+			</li>
+			<li Class="WhatTheHack.DefModExtension_Hediff_WorkModule">
+				<workTypes>
+					<li>WTHExCore_Gastro</li>
+				</workTypes>
+				<skillLevel>20</skillLevel>
+			</li>
+		</modExtensions>
+	</HediffDef>
+</Defs>

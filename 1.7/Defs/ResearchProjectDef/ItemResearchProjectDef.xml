@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+	<!-- Plasmoid Fuel Reserve -->
+	<ResearchProjectDef>
+		<defName>WTHExCore_MechBatteryCharger</defName>
+		<label>Plasmoid Fuel Reserve</label>
+		<tab>WTH_ResearchTab</tab>
+		<techLevel>Spacer</techLevel>
+		<description>Produce a plasmoid drink, a quick way to replenish energy.</description>
+		<baseCost>3000</baseCost>
+		<prerequisites>
+		  <li>WTH_MechanoidWorkshop</li>
+		</prerequisites>
+		<researchViewX>3</researchViewX>
+		<researchViewY>5</researchViewY>
+	</ResearchProjectDef>
+</Defs>

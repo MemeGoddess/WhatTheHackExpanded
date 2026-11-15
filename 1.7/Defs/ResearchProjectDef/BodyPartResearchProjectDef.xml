@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+	<!-- Solar module -->
+	<ResearchProjectDef>
+		<defName>WTHExCore_SolarModule</defName>
+		<label>Solar Module</label>
+		<tab>WTH_ResearchTab</tab>
+		<techLevel>Spacer</techLevel>
+		<description>Install an additional, solar-dependent power source on your mechanoids.</description>
+		<baseCost>1200</baseCost>
+		<prerequisites>
+		  <li>WTH_BatteryExpansionModule</li>
+		</prerequisites>
+		<researchViewX>4</researchViewX>
+		<researchViewY>4.5</researchViewY>
+	</ResearchProjectDef>
+	
+	<!-- EMP Burst Module -->
+	<ResearchProjectDef>
+		<defName>WTHExCore_EMPBurstModule</defName>
+		<label>EMP Burst Module</label>
+		<tab>WTH_ResearchTab</tab>
+		<techLevel>Spacer</techLevel>
+		<description>Learn how to safely install an anti-machine weapon devices into the machine itself.</description>
+		<baseCost>2500</baseCost>
+		<prerequisites>
+		  <li>WTH_SelfDestruct</li>
+		</prerequisites>
+		<researchViewX>4</researchViewX>
+		<researchViewY>1</researchViewY>
+	</ResearchProjectDef>
+	
+	<!-- Nursing Arm -->
+	<ResearchProjectDef>
+		<defName>WTHExCore_NursingArm</defName>
+		<label>Nursing Arm</label>
+		<tab>WTH_ResearchTab</tab>
+		<techLevel>Spacer</techLevel>
+		<description>Turn your robots into med-bots, compassionate and caring.</description>
+		<baseCost>1200</baseCost>
+		<prerequisites>
+		  <li>WTH_RepairModule</li>
+		</prerequisites>
+		<researchViewX>6</researchViewX>
+		<researchViewY>2</researchViewY>
+	</ResearchProjectDef>
+	
+	<!-- Maintaining Arm -->
+	<ResearchProjectDef>
+		<defName>WTHExCore_MaintainingArm</defName>
+		<label>Maintaining Arm</label>
+		<tab>WTH_ResearchTab</tab>
+		<techLevel>Spacer</techLevel>
+		<description>Upgrade mechanoids with repair equipment.</description>
+		<baseCost>1200</baseCost>
+		<prerequisites>
+		  <li>WTH_RepairModule</li>
+		</prerequisites>
+		<researchViewX>6</researchViewX>
+		<researchViewY>3</researchViewY>
+	</ResearchProjectDef>
+	
+	<!-- Gastro module -->
+	<ResearchProjectDef>
+		<defName>WTHExCore_GastroModule</defName>
+		<label>Gastro Module</label>
+		<tab>WTH_ResearchTab</tab>
+		<techLevel>Spacer</techLevel>
+		<description>Upload Glitterworld-quality recipe data to make your mechanoids into amazing chefs</description>
+		<baseCost>2000</baseCost>
+		<prerequisites>
+		  <li>WTH_WorkModules</li>
+		</prerequisites>
+		<researchViewX>7</researchViewX>
+		<researchViewY>1</researchViewY>
+	</ResearchProjectDef>
+	
+	<!-- Rescue module -->
+	<ResearchProjectDef>
+		<defName>WTHExCore_RescueModule</defName>
+		<label>Rescue Module</label>
+		<tab>WTH_ResearchTab</tab>
+		<techLevel>Spacer</techLevel>
+		<description>First-responder protocols used in advanced worlds allow mechanoids to recover wounded pawns with ease.</description>
+		<baseCost>2000</baseCost>
+		<prerequisites>
+		  <li>WTH_WorkModules</li>
+		</prerequisites>
+		<researchViewX>7</researchViewX>
+		<researchViewY>2</researchViewY>
+	</ResearchProjectDef>
+	
+	<!-- Husbandry Arm -->
+	<ResearchProjectDef>
+		<defName>WTHExCore_HusbandryArm</defName>
+		<label>Husbandry Arm</label>
+		<tab>WTH_ResearchTab</tab>
+		<techLevel>Spacer</techLevel>
+		<description>Research schematics for specialized mechanoids that can harvest animal products, but cannot tame.</description>
+		<baseCost>2000</baseCost>
+		<prerequisites>
+		  <li>WTH_WorkModules</li>
+		</prerequisites>
+		<researchViewX>7</researchViewX>
+		<researchViewY>3</researchViewY>
+	</ResearchProjectDef>
+</Defs>

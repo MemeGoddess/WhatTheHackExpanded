@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+	
+    <Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Gastronomy (Continued)</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<success>Always</success>
+			<operations>	
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="WTH_TableMechanoidWorkshop"]/recipes</xpath>
+					<value>
+ 						<li>WTHExCore_Craft_ButlerModule</li>
+					</value>
+				</li>
+				
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[@ParentName="BaseMechanoid" or (race/fleshType = "Mechanoid" and not (@ParentName="BaseMechanoid") and not (@Name="BaseMechanoid"))]/recipes</xpath>
+					<value>
+ 						<li>WTHExCore_InstallButlerModule</li>
+					</value>
+				</li>
+				
+				<li Class="PatchOperationAdd">
+					<xpath>Defs</xpath>
+					<value>
+						<!-- Butler module -->
+						<ResearchProjectDef>
+							<defName>WTHExCore_ButlerModule</defName>
+							<label>Butler Module</label>
+							<tab>WTH_ResearchTab</tab>
+							<techLevel>Spacer</techLevel>
+							<description>Use personality matrices from mechanoids designed to serve the richest nobles of the Empire and have them deliver food and wait tables for guests.</description>
+							<baseCost>2000</baseCost>
+							<prerequisites>
+							  <li>WTH_WorkModules</li>
+							</prerequisites>
+							<researchViewX>7</researchViewX>
+							<researchViewY>4</researchViewY>
+						</ResearchProjectDef>
+					</value>
+				</li>
+				
+				<li Class="PatchOperationAdd">
+					<xpath>Defs</xpath>
+					<value>
+					  <!-- Butler Module -->
+					  <ThingDef ParentName="BodyPartBase">
+						<defName>WTHExCore_ButlerModule</defName>
+						<label>Butler Module</label>
+						<description>Normally, the sight of a mechanoid in your kitchen or living room implies imminent death, but this module ensures that the only aiming it'll do is aim to please! Guaranteed to serve meals with grace, and someone even programmed an authentic French accent from Old Earth into it as well. Advanced facial recognition algorithms keenly observes your guests for any dissatisfaction, and thermal vision makes sure that your meals are fully cooked and still hot while being served.</description>
+						<graphicData>
+						  <texPath>Things/ModulenArm/Module/ButlerModule</texPath>
+						  <graphicClass>Graphic_Single</graphicClass>
+						</graphicData>
+						<soundInteract>Metal_Drop</soundInteract>
+						<soundDrop>Standard_Drop</soundDrop>
+						<stackLimit>1</stackLimit>
+						<statBases>
+						  <WorkToMake>7000</WorkToMake>
+						  <MaxHitPoints>70</MaxHitPoints>
+						  <Mass>0.6</Mass>
+						  <Flammability>1.0</Flammability>
+						  <DeteriorationRate>2.0</DeteriorationRate>
+						  <SellPriceFactor>0.70</SellPriceFactor>
+						</statBases>
+						<intricate>true</intricate>
+						<thingCategories>
+						  <li>Module</li>
+						</thingCategories>
+					  </ThingDef>
+					</value>
+				</li>
+				
+				<li Class="PatchOperationAdd">
+					<xpath>Defs</xpath>
+					<value>
+					  <!--   Butler Module  -->
+					  <RecipeDef ParentName="WTH_Craft_Module_Base">
+						<defName>WTHExCore_Craft_ButlerModule</defName>
+						<label>Craft Butler Module</label>
+						<description>Make a module that allows mechanoids to serve food with Orion's Gastronomy</description>
+						<ingredients>
+							<li>
+								<filter>
+									<thingDefs>
+										<li>WTH_MechanoidChip</li>
+									</thingDefs>
+								</filter>
+								<count>2</count>
+							</li>
+							<li>
+								<filter>
+									<thingDefs>
+										<li>Plasteel</li>
+									</thingDefs>
+								</filter>
+								<count>20</count>
+							</li>
+							<li>
+								<filter>
+									<thingDefs>
+										<li>ComponentSpacer</li>
+									</thingDefs>
+								</filter>
+								<count>1</count>
+							</li>
+							<li>
+								<filter>
+									<thingDefs>
+										<li>WTH_MechanoidParts</li>
+									</thingDefs>
+								</filter>
+								<count>40</count>
+							</li>
+						</ingredients>
+						<fixedIngredientFilter>
+							<thingDefs>
+								<li>WTH_MechanoidChip</li>
+								<li>Plasteel</li>
+								<li>ComponentSpacer</li>
+								<li>WTH_MechanoidParts</li>
+							</thingDefs>
+						</fixedIngredientFilter>
+						<products>
+						  <WTHExCore_ButlerModule>1</WTHExCore_ButlerModule>
+						</products>
+							<skillRequirements>
+								<Crafting>8</Crafting>
+							</skillRequirements>
+						<workSkill>Crafting</workSkill>
+						<researchPrerequisite>WTHExCore_ButlerModule</researchPrerequisite>
+					  </RecipeDef>
+					</value>
+				</li>
+				
+				<li Class="PatchOperationAdd">
+					<xpath>Defs</xpath>
+					<value>
+						<!-- Butler Module -->
+						<HediffDef>
+							<defName>WTHExCore_ButlerModule</defName>
+							<label>Butler Module</label>
+							<description>Butler Module.</description>
+							<defaultLabelColor>(0.5, 0.5, 0.9)</defaultLabelColor>
+							<isBad>false</isBad>	
+							<stages>
+								<li>
+									<capMods>
+										<li>
+										  <capacity>Manipulation</capacity>
+										  <offset>-0.1</offset>
+										</li>
+									</capMods>  
+								</li>
+							</stages>		
+							<modExtensions>
+								<li Class="WhatTheHack.DefModExtension_Hediff">
+									<extraButcherProduct>WTHExCore_ButlerModule</extraButcherProduct>
+									<canUninstall>true</canUninstall>
+									<destroyOnDeathChance>0.65</destroyOnDeathChance>
+								</li>
+								<li Class="WhatTheHack.DefModExtension_Hediff_WorkModule">
+									<workTypes>
+										<li>Gastronomy_Waiting</li>
+									</workTypes>
+									<skillLevel>10</skillLevel>
+								</li>
+							</modExtensions>
+						</HediffDef>
+					</value>
+				</li>
+				
+				<li Class="PatchOperationAdd">
+					<xpath>Defs</xpath>
+					<value>
+						<!-- Butler module -->
+						<ResearchProjectDef>
+							<defName>WTHExCore_ButlerModule</defName>
+							<label>Butler Module</label>
+							<tab>WTH_ResearchTab</tab>
+							<techLevel>Spacer</techLevel>
+							<description>Use personality matrices from mechanoids designed to serve the richest nobles of the Empire and have them deliver food and wait tables for guests.</description>
+							<baseCost>2000</baseCost>
+							<prerequisites>
+							  <li>WTH_WorkModules</li>
+							</prerequisites>
+							<researchViewX>7</researchViewX>
+							<researchViewY>4</researchViewY>
+						</ResearchProjectDef>
+					</value>
+				</li>
+				
+				<li Class="PatchOperationAdd">
+					<xpath>Defs</xpath>
+					<value>
+					  <!--   Install Butler Module  -->
+					  <RecipeDef>
+							<defName>WTHExCore_InstallButlerModule</defName>
+							<label>Install Butler Module</label>
+							<description>Install a Butler Module.</description>
+							<workerClass>WhatTheHack.Recipes.Recipe_ModifyMechanoid_WorkModule</workerClass>
+							<jobString>Installing Butler Module.</jobString>
+							<workAmount>5000</workAmount>
+							<surgerySuccessChanceFactor>1.3</surgerySuccessChanceFactor>
+							<deathOnFailedSurgeryChance>0.05</deathOnFailedSurgeryChance>
+							<skillRequirements>
+								<Crafting>5</Crafting>
+								<Intellectual>5</Intellectual>
+							</skillRequirements>
+							<workSkill>Intellectual</workSkill>
+							<ingredients>
+								<li>
+									<filter>
+										<thingDefs>
+											<li>WTHExCore_ButlerModule</li>
+										</thingDefs>
+									</filter>
+									<count>1</count>
+								</li>
+							</ingredients>		
+							<appliedOnFixedBodyParts>
+								<li>Reactor</li>
+							</appliedOnFixedBodyParts>
+							<addsHediff>WTHExCore_ButlerModule</addsHediff>
+							<modExtensions>
+								<li Class="WhatTheHack.DefModExtension_Recipe">
+									<requireBed>true</requireBed>
+								</li>
+							</modExtensions>
+					  </RecipeDef>
+					</value>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+	
+</Patch>

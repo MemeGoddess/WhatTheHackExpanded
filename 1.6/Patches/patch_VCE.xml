@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>What the Hack?! (Continued)</li>			
+		</mods>
+		<match Class="PatchOperationSequence">
+			<success>Always</success>
+			<operations>
+				<li Class="PatchOperationFindMod">
+					<mods>
+						<li>Vanilla Cooking Expanded</li>
+					</mods>
+					<match Class="PatchOperationSequence">
+						<success>Always</success>
+						<operations>
+							<li Class="PatchOperationAdd">
+								<xpath>/Defs</xpath>
+								<value>
+								  <WorkGiverDef>
+									<defName>Gastro_VCE_DoBillsPrep</defName>
+									<label>work on condiments at prep table</label>
+									<giverClass>WorkGiver_DoBill</giverClass>
+									<workType>WTHExCore_Gastro</workType>
+									<priorityInType>160</priorityInType>
+									<fixedBillGiverDefs>
+										<li>VCE_CondimentPrepTable</li> 
+									</fixedBillGiverDefs>
+									<verb>prep condiments</verb>
+									<gerund>working on condiments at</gerund>
+									<requiredCapacities>
+										<li>Manipulation</li>
+									</requiredCapacities>
+									<prioritizeSustains>true</prioritizeSustains>
+								  </WorkGiverDef>
+								</value>
+							</li>	
+						</operations>						
+					</match>
+				</li> 
+			</operations>
+		</match>
+	</Operation>		
+</Patch>

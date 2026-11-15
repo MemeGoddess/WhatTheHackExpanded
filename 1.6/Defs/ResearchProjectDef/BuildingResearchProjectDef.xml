@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+	<!-- Portable Hacking Table -->
+	<ResearchProjectDef>
+		<defName>WTHExCore_PortableHackingTable</defName>
+		<label>Portable Hacking Table</label>
+		<tab>WTH_ResearchTab</tab>
+		<techLevel>Spacer</techLevel>
+		<description>portable mechanoid hacking facility research.</description>
+		<baseCost>1000</baseCost>
+		<prerequisites>
+		  <li>WTH_HackingBasics</li>
+		</prerequisites>
+		<researchViewX>1.5</researchViewX>
+		<researchViewY>6.5</researchViewY>
+	</ResearchProjectDef>
+</Defs>

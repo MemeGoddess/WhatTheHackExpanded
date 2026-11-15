@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>What the Hack?! (Continued)</li>			
+		</mods>
+		<match Class="PatchOperationSequence">
+			<success>Always</success> 
+			<operations>
+				<li Class="PatchOperationFindMod">
+					<mods>
+						<li>Wall Mounted Turrets (Continued)</li>
+					</mods>
+					<match Class="PatchOperationSequence">
+						<success>Always</success>
+						<operations>
+							<li Class="PatchOperationAdd">
+								<xpath>Defs/ThingDef[defName="WallTurretMiniGun"]</xpath>
+								<value>
+									<minifiedDef>MinifiedThing</minifiedDef>
+									<thingCategories>
+									  <li>BuildingsSecurity</li>
+									</thingCategories>
+								</value>
+							</li> 
+							<li Class="PatchOperationAdd">
+								<xpath>Defs/ThingDef[defName="WallRocketTurret"]</xpath>
+								<value>
+									<minifiedDef>MinifiedThing</minifiedDef>
+									<thingCategories>
+									  <li>BuildingsSecurity</li>
+									</thingCategories>
+								</value>
+							</li> 
+							<li Class="PatchOperationAdd">
+								<xpath>Defs/ThingDef[defName="WallTurret"]</xpath>
+								<value>
+									<minifiedDef>MinifiedThing</minifiedDef>
+									<thingCategories>
+									  <li>BuildingsSecurity</li>
+									</thingCategories>
+								</value>
+							</li> 
+							<li Class="PatchOperationAdd">
+								<xpath>Defs/ThingDef[defName="WallFlameTurret"]</xpath>
+								<value>
+									<minifiedDef>MinifiedThing</minifiedDef>
+									<thingCategories>
+									  <li>BuildingsSecurity</li>
+									</thingCategories>
+								</value>
+							</li> 
+							<li Class="PatchOperationAdd">
+								<xpath>Defs/ThingDef[defName = "WallTurretMiniGun"]/comps</xpath>
+								<value>
+									<li Class="WhatTheHack.Comps.CompProperties_Mountable"></li>
+								</value>
+							</li>
+							<li Class="PatchOperationAdd">
+								<xpath>Defs/ThingDef[defName = "WallRocketTurret"]/comps</xpath>
+								<value>
+									<li Class="WhatTheHack.Comps.CompProperties_Mountable"></li>
+								</value>
+							</li>
+							<li Class="PatchOperationAdd">
+								<xpath>Defs/ThingDef[defName = "WallTurret"]/comps</xpath>
+								<value>
+									<li Class="WhatTheHack.Comps.CompProperties_Mountable"></li>
+								</value>
+							</li>
+							<li Class="PatchOperationAdd">
+								<xpath>Defs/ThingDef[defName = "WallFlameTurret"]/comps</xpath>
+								<value>
+									<li Class="WhatTheHack.Comps.CompProperties_Mountable"></li>
+								</value>
+							</li>
+						</operations>						
+					</match>
+				</li> 
+			</operations>
+		</match>
+	</Operation>
+</Patch>

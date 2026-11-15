@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+	
+    <Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>What the Hack?! (Continued)</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<!-- <success>Always</success> -->
+			<operations>
+				
+				<!-- module -->
+				
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="WTH_GrowingModule" 
+										or defName = "WTH_FirefightingModule"
+										or defName = "WTH_CleaningModule"
+										or defName = "WTH_OverdriveModule"
+										or defName = "WTH_SpeedModule"
+										or defName = "WTH_CargoModule"
+										or defName = "WTH_OpticSensorModule"
+										or defName = "WTH_ArmorModule"
+										or defName = "WTH_HaulingModule"
+										or defName = "WTH_TurretModule"
+										or defName = "WTH_SelfDestructModule"
+										or defName = "WTH_BatteryExpansionModule"
+										or defName = "WTH_VanometricModule"
+										or defName = "WTH_RepairModule"
+										or defName = "WTH_RepairArm"
+										or defName = "WTH_BeltModule"
+										]/thingCategories</xpath>
+					<value>
+						<thingCategories>
+						  <li>Module</li>
+						</thingCategories>
+					</value>
+				</li> 
+				
+				<!-- table -->
+				
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="WTH_TableMechanoidWorkshop"]/recipes</xpath>
+					<value>
+						<li>WTHExCore_Craft_SolarModule</li>
+						<li>WTHExCore_Craft_MiningModule</li>
+						<li>WTHExCore_Craft_CraftingModule</li>
+						<li>WTHExCore_Craft_NursingArm</li>
+						<li>WTHExCore_Craft_MaintainingArm</li>
+						<li>WTHExCore_Craft_EMPBurstModule</li>
+						<li>WTHExCore_Craft_RescueModule</li>
+						<li>WTHExCore_Craft_GastroModule</li>
+						<li>WTHExCore_Craft_HusbandryArm</li>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[@ParentName="BaseMechanoid" or (race/fleshType = "Mechanoid" and not (@ParentName="BaseMechanoid") and not (@Name="BaseMechanoid"))]/recipes</xpath>
+					<value>
+						<li>WTHExCore_InstallSolarModule</li>
+						<li>WTHExCore_InstallMiningModule</li>
+						<li>WTHExCore_InstallCraftingModule</li>
+						<li>WTHExCore_InstallNursingArm</li>
+						<li>WTHExCore_InstallMaintainingArm</li>
+						<li>WTHExCore_InstallEMPBurstModule</li>
+						<li>WTHExCore_InstallSelfRetainmentMechanitePackage</li>
+						<li>WTHExCore_InstallRescueModule</li>
+						<li>WTHExCore_InstallGastroModule</li>
+						<li>WTHExCore_InstallHusbandryArm</li>
+					</value>
+				</li>
+				
+				<!-- turret -->
+				
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[@Name="AutocannonTurret"]</xpath>
+					<value>
+						<minifiedDef>MinifiedThing</minifiedDef>
+						<thingCategories>
+						  <li>BuildingsSecurity</li>
+						</thingCategories>
+						<comps><li Class="WhatTheHack.Comps.CompProperties_Mountable"></li></comps>
+					</value>
+				</li> 
+				
+				<!-- job -->
+				
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThinkTreeDef[defName = "Mechanoid" or defName = "Mechanoid_Skullywag"]/thinkRoot[@Class = "ThinkNode_Priority"]/subNodes</xpath>
+					<order>Prepend</order>
+					<value>
+						<li Class="WTHExCore.ThinkNode_ConditionalMechanoidRecharge">
+							<subNodes>
+								<li Class="WTHExCore.JobGiver_MechanoidRecharge"/>
+							</subNodes>
+						</li>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/RecipeDef[defName="WTH_ImplantAI"]/workerClass</xpath>
+					<value>
+						<workerClass>WhatTheHack.Recipes.Recipe_ModifyMechanoid_WorkModule</workerClass>
+					</value>
+				</li> 
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/HediffDef[defName="WTH_ReplacedAI"]/modExtensions</xpath>
+					<value>
+						<li Class="WhatTheHack.DefModExtension_Hediff_WorkModule">
+							<workTypes>
+								<li>Research</li>
+							</workTypes>
+							<skillLevel>20</skillLevel>
+						</li>
+					</value>
+				</li> 
+				
+				<!-- MechanoidPlatform Roof holder -->
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName = "WTH_MechanoidPlatform"]</xpath>
+					<value>
+						<holdsRoof>true</holdsRoof>
+						<specialDisplayRadius>8</specialDisplayRadius>
+					</value>
+				</li>
+				
+				<!-- recipe update -->
+				
+				<!-- not the best way to patch (if possible only replace devilstrand li block to plasteel li block) -->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/RecipeDef[defName="WTH_Craft_FirefightingModule"]/ingredients</xpath>
+					<value>
+						<ingredients>
+							<li>
+								<filter>
+									<thingDefs>
+										<li>Plasteel</li>
+									</thingDefs>
+								</filter>
+								<count>20</count>
+							</li>
+							<li>
+								<filter>
+									<thingDefs>
+										<li>ComponentIndustrial</li>
+									</thingDefs>
+								</filter>
+								<count>4</count>
+							</li>
+							<li>
+								<filter>
+									<thingDefs>
+										<li>WTH_MechanoidParts</li>
+									</thingDefs>
+								</filter>
+								<count>10</count>
+							</li>
+							<li>
+								<filter>
+									<thingDefs>
+										<li>WTH_MechanoidChip</li>
+									</thingDefs>
+								</filter>
+								<count>1</count>
+							</li>
+						</ingredients>
+					</value>
+				</li> 
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/RecipeDef[defName="WTH_Craft_FirefightingModule"]/fixedIngredientFilter</xpath>
+					<value>
+						<fixedIngredientFilter>
+							<thingDefs>
+								<li>Plasteel</li>
+								<li>ComponentIndustrial</li>
+								<li>WTH_MechanoidChip</li>
+								<li>WTH_MechanoidParts</li>
+							</thingDefs>
+						</fixedIngredientFilter>
+					</value>
+				</li> 
+			</operations>
+		</match>
+	</Operation>
+	
+</Patch>

@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <!-- Maintaining Arm --> 
+  <ThingDef ParentName="BodyPartBase">
+    <defName>WTHExCore_MaintainingArm</defName>
+    <label>Maintaining Arm</label>
+    <description>Packing a universal set of construction equipment into a single module was a demanding task. Several tools were left out, such as a jackhammer and a concrete mixer. The main tool mounted on a flexible arm is a huge welding machine. That being said, a robot enhanced with this upgrade will be able to handle most repair work, even for technologically advanced buildings. It will also attempt to repair other machines modules.</description>
+    <graphicData>
+      <texPath>Things/ModulenArm/Arm/MaintaingArm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <statBases>
+	  <WorkToMake>4000</WorkToMake>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.6</Mass>
+      <Flammability>1.0</Flammability>
+	  <DeteriorationRate>2.0</DeteriorationRate>
+	  <SellPriceFactor>0.70</SellPriceFactor>
+	</statBases>
+    <intricate>true</intricate>
+    <thingCategories>
+      <li>Module</li>
+    </thingCategories>
+  </ThingDef>
+  
+  <!-- Nursing Arm --> 
+  <ThingDef ParentName="BodyPartBase">
+    <defName>WTHExCore_NursingArm</defName>
+    <label>Nursing Arm</label>
+    <description>In addition to superbly accurate arm, this module includes anything from a simple set stiffeners to transfusion accessories and laser wound sealer. It’s all you need to turn a mechanoid into a competent doctor. Bonus veterinary software is included. Automaton retrofitted with this arm will act like a doctor with 15 years of experience. The only catch is that more complicated operations are not something you can trust to a hacked combat machine. They will only undertake simple tasks that are surely able to heal.</description>
+    <graphicData>
+      <texPath>Things/ModulenArm/Arm/NursingArm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <statBases>
+	  <WorkToMake>4000</WorkToMake>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.6</Mass>
+      <Flammability>1.0</Flammability>
+	  <DeteriorationRate>2.0</DeteriorationRate>
+	  <SellPriceFactor>0.70</SellPriceFactor>
+	</statBases>
+    <intricate>true</intricate>
+    <thingCategories>
+      <li>Module</li>
+    </thingCategories>
+  </ThingDef>
+  
+  <!-- Crafting Module -->
+  <ThingDef ParentName="BodyPartBase">
+    <defName>WTHExCore_CraftingModule</defName>
+    <label>Crafting Module</label>
+    <description>"This chipset contains over 100 terabytes of data on the properties of materials occurring on this galaxy rim worlds, as well as detailed descriptions of possible processes for their most efficient utilization. Mechanoid with this software will be able to manufacture items on par with skilled professionals. This is, however, a peak of possible performance. They will never reach a master level of craftsmanship possible to emotional living beings. That being said, robots with advanced AI might try engraving their work with peculiar attempts at art. Results vary from laughable to terrifying."</description>
+    <graphicData>
+      <texPath>Things/ModulenArm/Module/CraftingModule</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <statBases>
+	  <MarketValue>950</MarketValue>
+	  <WorkToMake>7000</WorkToMake>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.6</Mass>
+      <Flammability>1.0</Flammability>
+	  <DeteriorationRate>2.0</DeteriorationRate>
+	  <SellPriceFactor>0.70</SellPriceFactor>
+	</statBases>
+    <intricate>true</intricate>
+    <thingCategories>
+      <li>Module</li>
+    </thingCategories>
+  </ThingDef>
+  
+  <!-- EMP Burst Module -->
+  <ThingDef ParentName="BodyPartBase">
+    <defName>WTHExCore_EMPBurstModule</defName>
+    <label>EMP Burst Module</label>
+    <description>For thousands of years, electromagnetic pulse technology has been the best anti-mech weapon known to mankind. 30kHz frequency wave of high voltage bypasses even most expensive insulating layers and damages any electronic device in the vicinity. This is non-nuclear version of EMP module, safe for the user. Improved machine will now be able to transfer its own energy outside, in a form of circular electromagnetic wave</description>
+    <graphicData>
+      <texPath>Things/ModulenArm/Module/EMPBurstModule</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <statBases>
+	  <MarketValue>1950</MarketValue>
+	  <WorkToMake>7000</WorkToMake>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.6</Mass>
+      <Flammability>1.0</Flammability>
+	  <DeteriorationRate>2.0</DeteriorationRate>
+	  <SellPriceFactor>0.70</SellPriceFactor>
+	</statBases>
+    <intricate>true</intricate>
+    <thingCategories>
+      <li>Module</li>
+    </thingCategories>
+  </ThingDef>
+  
+  <!-- Mining Module -->
+  <ThingDef ParentName="BodyPartBase">
+    <defName>WTHExCore_MiningModule</defName>
+    <label>Mining Module</label>
+    <description>This database includes detailed manuals and instruction courses for the most popular mining equipment. It even has a Miners Monthly gold collection preloaded on it. (The subscription includes a 18+ centerfolds, so cover the external screens if the robot works outside the mine.) Bots upgraded with this chip can safely take care of mining tasks, both opencast and deep drilling. According to the practice test included on the disk, they would pass the mining license exam with the "skilled professional" result.</description>
+	<graphicData>
+      <texPath>Things/ModulenArm/Module/MiningModule</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <statBases>
+	  <WorkToMake>7000</WorkToMake>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.6</Mass>
+      <Flammability>1.0</Flammability>
+	  <DeteriorationRate>2.0</DeteriorationRate>
+	  <SellPriceFactor>0.70</SellPriceFactor>
+	</statBases>
+    <intricate>true</intricate>
+    <thingCategories>
+      <li>Module</li>
+    </thingCategories>
+  </ThingDef>
+  
+  <!-- Self-Retainment Mechanite Package -->
+  <ThingDef ParentName="BodyPartBase">
+    <defName>WTHExCore_Craft_SelfRetainmentMechanitePackage</defName>
+    <label>Self-Retainment Mechanite Package</label>
+    <description>Nanorobotics is the future of science, and for many glitterworlds – the present. A swarm of microscopic robots working together on one task, acting as a mind-hive is an impressive thing to watch. Even if expensive and time-consuming to properly program. Automanon lucky enough to receive this upgrade will have 300 000 000 of nanites constantly repairing their structure on molecular level. Removal of damage begins fractions of a second after taking damage. Invisible to the naked eye, the process can seem almost miraculous. After all, any sufficiently advanced technology is equivalent to magic.</description>
+    <graphicData>
+      <texPath>Things/Rare/SelfretainmentMechanitePackage</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <statBases>
+	  <MarketValue>1900</MarketValue>
+	  <WorkToMake>7000</WorkToMake>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.6</Mass>
+      <Flammability>1.0</Flammability>
+	  <DeteriorationRate>2.0</DeteriorationRate>
+	  <SellPriceFactor>0.70</SellPriceFactor>
+	</statBases>
+    <intricate>true</intricate>
+    <techLevel>Ultra</techLevel>
+    <tradeTags>
+      <li>ExoticMisc</li>
+    </tradeTags>
+    <thingSetMakerTags>
+      <li>RewardStandardMidFreq</li>
+    </thingSetMakerTags>
+    <thingCategories>
+      <li>Module</li>
+    </thingCategories>
+  </ThingDef>
+  
+  <!-- Solar Module -->
+  <ThingDef ParentName="BodyPartBase">
+    <defName>WTHExCore_SolarModule</defName>
+    <label>Solar Module</label>
+    <description>Solar cells are one of the most reliable inventions in human inventions repertoire.  Invented thousands of years ago, yet we still use them. They proved to be a reliable source of energy in space and on planets with stable day-night cycle. This crude module can be simply welded onto a outer shell, preferably somewhere exposed to the sun rays. The platform on which the panel is mounted has a light sensor and automatically adjusts to its highest intensity point, to generate most energy possible.</description>
+    <graphicData>
+      <texPath>Things/ModulenArm/Module/SolarModule</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <statBases>
+	  <WorkToMake>7000</WorkToMake>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.6</Mass>
+      <Flammability>1.0</Flammability>
+	  <DeteriorationRate>2.0</DeteriorationRate>
+	  <SellPriceFactor>0.70</SellPriceFactor>
+	</statBases>
+    <intricate>true</intricate>
+    <thingCategories>
+      <li>Module</li>
+    </thingCategories>
+  </ThingDef>
+  
+  <!-- Gastro Module -->
+  <ThingDef ParentName="BodyPartBase">
+    <defName>WTHExCore_GastroModule</defName>
+    <label>Gastro Module</label>
+    <description>This module uses software stolen from the Stellarch's personal kitchen, where any Chef who cooks a poor quality meal is fired, and anyone who gives the Stellarch food poisoning is executed or exiled. Thus, the module repurposes the advanced chemoreceptors that Mechanoids normally use to hunt down humans for the more refined purpose of cooking. However, due to software limitations, it refuses to cook any simple meals as they are "not worthy of Royalty". It can still ferment and brew liquors though. Unfortunately, the module is trained on the food safety standards used on Glitterworlds, and so such care is taken in the preparation and processing of meals that it works very slowly compared to human workers. It's still perfect for luxury foods, where the sheer artistry it possesses can be put on display. Another plus side compared to human cooks and brewers is the lack of any inclination to sample its own product (it prefers the taste of plasmoid fuel).</description>
+    <graphicData>
+      <texPath>Things/ModulenArm/Module/GastroModule</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <statBases>
+	  <WorkToMake>7000</WorkToMake>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.6</Mass>
+      <Flammability>1.0</Flammability>
+	  <DeteriorationRate>2.0</DeteriorationRate>
+	  <SellPriceFactor>0.70</SellPriceFactor>
+	</statBases>
+    <intricate>true</intricate>
+    <thingCategories>
+      <li>Module</li>
+    </thingCategories>
+  </ThingDef>
+  
+  <!-- Rescue Module -->
+  <ThingDef ParentName="BodyPartBase">
+    <defName>WTHExCore_RescueModule</defName>
+    <label>Rescue Module</label>
+    <description>A bootleg copy of the personality matrix used for EM and firefighter mechanoids on advanced worlds, this module allows mechanoids to recover downed pawns and carry them to safety. For obvious reasons, we can't recommend that this be installed in Scythers! In other cases, the sheer armor and fearlessness of mechanoids makes them superior to squishy human pawns or even trained animals when it comes to recovering the wounded.</description>
+    <graphicData>
+      <texPath>Things/ModulenArm/Module/RescueModule</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <statBases>
+	  <WorkToMake>7000</WorkToMake>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.6</Mass>
+      <Flammability>1.0</Flammability>
+	  <DeteriorationRate>2.0</DeteriorationRate>
+	  <SellPriceFactor>0.70</SellPriceFactor>
+	</statBases>
+    <intricate>true</intricate>
+    <thingCategories>
+      <li>Module</li>
+    </thingCategories>
+  </ThingDef>
+  
+  <!-- Husbandry Arm -->
+  <ThingDef ParentName="BodyPartBase">
+    <defName>WTHExCore_HusbandryArm</defName>
+    <label>Husbandry Arm</label>
+    <description>While most Urbworlds or Glitterworlds no longer have any need for livestock, export variants of mechanoids with specialized equipment for animal husbandry are popular throughout the Rim. This module allows the mech to shear, milk or otherwise manage animals and their products. Still, no amount of paint or custom voicelines help animals feel safe around them, so they're incapable of training. Seeing Scythers shearing sheep is guaranteed to confuse any tribal visitors you might have!</description>
+    <graphicData>
+      <texPath>Things/ModulenArm/Arm/HusbandryArm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <statBases>
+	  <WorkToMake>7000</WorkToMake>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.6</Mass>
+      <Flammability>1.0</Flammability>
+	  <DeteriorationRate>2.0</DeteriorationRate>
+	  <SellPriceFactor>0.70</SellPriceFactor>
+	</statBases>
+    <intricate>true</intricate>
+    <thingCategories>
+      <li>Module</li>
+    </thingCategories>
+  </ThingDef>
+</Defs>

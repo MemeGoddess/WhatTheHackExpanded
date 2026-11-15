@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>What the Hack?! (Continued)</li>			
+		</mods>
+		<match Class="PatchOperationSequence">
+			<success>Always</success>
+			<operations>
+				<li Class="PatchOperationFindMod">
+					<mods>
+						<li>Rim-Effect: Core</li>
+					</mods>
+					<match Class="PatchOperationSequence">
+						<success>Always</success>
+						<operations>
+							<li Class="PatchOperationAdd">
+								<xpath>Defs/ThingDef[@ParentName="RE_HeavyMassAcceleratorTurret"]</xpath>
+								<value>
+									<minifiedDef>MinifiedThing</minifiedDef>
+									<thingCategories>
+									  <li>BuildingsSecurity</li>
+									</thingCategories>
+								</value>
+							</li> 
+							<li Class="PatchOperationAdd">
+								<xpath>Defs/ThingDef[defName = "RE_Turret_MassAccelerator" or @ParentName="RE_HeavyMassAcceleratorTurret"]/comps</xpath>
+								<value>
+									<li Class="WhatTheHack.Comps.CompProperties_Mountable"></li>
+								</value>
+							</li>
+						</operations>						
+					</match>
+				</li> 
+			</operations>
+		</match>
+	</Operation>
+</Patch>

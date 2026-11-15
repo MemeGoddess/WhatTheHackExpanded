@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <!-- EMP ability -->
+  <JobDef>
+    <defName>WTHExCore_Ability_EMPBurstModule</defName>
+    <reportString>Using EMP ability</reportString>
+    <driverClass>WTHExCore.JobDriver_MechanoidAbility_EMP</driverClass>
+    <casualInterruptible>false</casualInterruptible>
+	<modExtensions>
+		<li Class="WhatTheHack.DefModExtension_Ability">
+			<warmupTicks>150</warmupTicks>
+			<powerDrain>50</powerDrain>
+		</li>
+	</modExtensions>
+  </JobDef>
+  
+  <!-- MechBatteryCharger -->
+  <JobDef>
+    <defName>WTHExCore_MechBatteryCharger</defName>
+    <driverClass>WTHExCore.JobDriver_MechanoidRecharge</driverClass>
+    <reportString>Linked to facility</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+  
+</Defs>

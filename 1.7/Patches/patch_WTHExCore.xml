@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+    <Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Combat Extended</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<success>Always</success>
+			<operations>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/TraderKindDef[defName = "Orbital_Exotic"]/stockGenerators</xpath>
+					<value>
+						<li Class="StockGenerator_SingleDef">
+							<thingDef>WTHExCore_Craft_SelfRetainmentMechanitePackage</thingDef>
+							<countRange>
+								<min>1</min>
+								<max>1</max>
+							</countRange>
+						</li>
+					</value>
+				</li>
+			</operations>
+		</match>
+		<nomatch Class="PatchOperationSequence">
+			<success>Always</success>
+			<operations>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/TraderKindDef[defName = "Orbital_Exotic"]/stockGenerators</xpath>
+					<value>
+						<!--<li Class="StockGenerator_SingleDef">
+							<thingDef>WTHExCore_ElectromagneticShieldBelt</thingDef>
+							<countRange>
+								<min>1</min>
+								<max>1</max>
+							</countRange>
+						</li>-->
+						<li Class="StockGenerator_SingleDef">
+							<thingDef>WTHExCore_Craft_SelfRetainmentMechanitePackage</thingDef>
+							<countRange>
+								<min>1</min>
+								<max>1</max>
+							</countRange>
+						</li>
+					</value>
+				</li>
+			</operations>
+		</nomatch>
+	</Operation>	
+</Patch>

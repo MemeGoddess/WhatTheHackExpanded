@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+		
+<WTHExCore_EMPBurst_Label>Activate EMP Burst</WTHExCore_EMPBurst_Label>	
+
+<WTHExCore_EMPBurst_Description>Burst out EMP shock to near enemies</WTHExCore_EMPBurst_Description>
+
+<WTHExCore_ConsumingPFR_Label>Consume Plasmoid Reserve</WTHExCore_ConsumingPFR_Label>
+
+<WTHExCore_ConsumingPFR_Description>Manually let mechanoid to consume Plasmoid Fuel Reserve.</WTHExCore_ConsumingPFR_Description>
+
+</LanguageData>
