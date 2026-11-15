@@ -9,19 +9,6 @@
   </supportedVersions>
 <modVersion IgnoreIfNoMatchingField="True">1.0.4</modVersion> 
   <description>
-Original mod by ggfirst
-https://steamcommunity.com/sharedfiles/filedetails/?id=2504546310
-If the original author requests it, I will remove this update.
-
---
-
-As much as I know everyone loves it when I say this:
-Please see the original mod page for details, infographics, anything you might want to know.
-
---
-
-Original mod notes (1.3):
-
 This mod is an extension of the wonderful Roolo creation, What the hack?!, which enables hacking and upgrading mechanoids.
 
 Among other features, this mod introduces new modules to upgrade your mechanoids even further.
@@ -52,7 +39,7 @@ Shakesthespeare: texture for items
   <modDependencies>
     <li>
         <packageId>memegoddess.whatthehack</packageId>
-        <displayName>What the Hack?! - Continued</displayName>
+        <displayName>What the Hack - Continued</displayName>
 		<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=3372841828</steamWorkshopUrl>
     </li>
   </modDependencies>
